@@ -1,0 +1,36 @@
+
+=== auc_summary ===
+            scheme                        model   auc  ci_low  ci_high   n
+leave_one_site_out           C: covariates only 0.394   0.357    0.431 984
+leave_one_site_out A: 8-gene panel + covariates 0.394   0.358    0.432 984
+leave_one_site_out    B: black box + covariates 0.529   0.491    0.567 984
+  stratified_5fold           C: covariates only 0.581   0.542    0.616 984
+  stratified_5fold A: 8-gene panel + covariates 0.563   0.525    0.602 984
+  stratified_5fold    B: black box + covariates 0.627   0.591    0.664 984
+
+=== delong_tests ===
+            scheme                                                comparison  auc_difference      z  p_value
+leave_one_site_out A: 8-gene panel + covariates vs B: black box + covariates          -0.135 -5.733    0.000
+leave_one_site_out        A: 8-gene panel + covariates vs C: covariates only          -0.000 -0.016    0.988
+leave_one_site_out           B: black box + covariates vs C: covariates only           0.135  5.619    0.000
+  stratified_5fold A: 8-gene panel + covariates vs B: black box + covariates          -0.064 -2.793    0.005
+  stratified_5fold        A: 8-gene panel + covariates vs C: covariates only          -0.018 -2.196    0.028
+  stratified_5fold           B: black box + covariates vs C: covariates only           0.046  2.065    0.039
+
+=== auc_by_site ===
+            scheme   site   n  n_controls  C: covariates only  A: 8-gene panel + covariates  B: black box + covariates
+leave_one_site_out Site_1 410         177               0.359                         0.409                      0.538
+leave_one_site_out Site_2 313          87               0.497                         0.474                      0.546
+leave_one_site_out Site_3 178          52               0.466                         0.453                      0.575
+leave_one_site_out Site_4  83          31               0.379                         0.370                      0.535
+
+=== auc_by_phase ===
+            scheme phase   n  n_controls  C: covariates only  A: 8-gene panel + covariates  B: black box + covariates
+leave_one_site_out   ESE 122          44               0.453                         0.443                      0.437
+leave_one_site_out   LSE 108          35               0.378                         0.360                      0.625
+leave_one_site_out   MSE 209          78               0.345                         0.331                      0.527
+leave_one_site_out    PE 473         170               0.373                         0.401                      0.536
+  stratified_5fold   ESE 122          44               0.528                         0.504                      0.543
+  stratified_5fold   LSE 108          35               0.392                         0.395                      0.628
+  stratified_5fold   MSE 209          78               0.586                         0.546                      0.651
+  stratified_5fold    PE 473         170               0.630                         0.610                      0.633

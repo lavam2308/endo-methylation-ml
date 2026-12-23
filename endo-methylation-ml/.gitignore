@@ -1,0 +1,11 @@
+# Large data files: re-download with scripts/00_download.sh
+data/
+# Local Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Large intermediate outputs
+results/*.parquet
+results/*.npy
+results/cpg_ids.csv
+results/04_log.txt

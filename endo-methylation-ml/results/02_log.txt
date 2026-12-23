@@ -1,0 +1,24 @@
+read 50,000 probes, kept 45,171
+read 100,000 probes, kept 90,003
+read 150,000 probes, kept 135,017
+read 200,000 probes, kept 179,926
+read 250,000 probes, kept 224,601
+read 300,000 probes, kept 268,684
+read 350,000 probes, kept 313,234
+read 400,000 probes, kept 357,895
+read 450,000 probes, kept 402,774
+read 500,000 probes, kept 447,905
+read 550,000 probes, kept 492,362
+read 600,000 probes, kept 537,158
+read 650,000 probes, kept 581,724
+read 700,000 probes, kept 626,158
+read 750,000 probes, kept 664,228
+read 759,345 probes, kept 664,228
+                            step      n
+                  probes in file 759345
+                 not in manifest      0
+Pidsley/sex-chromosome exclusion  95117
+               any missing value      0
+                            kept 664228
+Exclusion list sizes: cross-reactive 43254 | CpG-site SNP 12378 | SBE SNP 413 | probe-body SNP (AF>=5%) 97345 | chrX/Y 19701
+Matrix shape (samples x CpGs): (984, 664228)

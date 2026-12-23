@@ -1,0 +1,7 @@
+scheme,comparison,auc_difference,z,p_value
+leave_one_site_out,A: 8-gene panel + covariates vs B: black box + covariates,-0.13510737924076743,-5.732961440274908,9.869207648175835e-09
+leave_one_site_out,A: 8-gene panel + covariates vs C: covariates only,-0.00016286718633362618,-0.015519716374198626,0.9876175549948946
+leave_one_site_out,B: black box + covariates vs C: covariates only,0.1349445120544338,5.619164793508451,1.91882770992743e-08
+stratified_5fold,A: 8-gene panel + covariates vs B: black box + covariates,-0.06356344355520971,-2.79337399997694,0.005216134546145782
+stratified_5fold,A: 8-gene panel + covariates vs C: covariates only,-0.01790860436393571,-2.195815432570167,0.028105156608936935
+stratified_5fold,B: black box + covariates vs C: covariates only,0.045654839191274,2.0645927023440476,0.03896155433624629
